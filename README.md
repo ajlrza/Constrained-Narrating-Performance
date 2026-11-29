@@ -7,6 +7,8 @@ Visual novels are often combined with text and images. Each components in a visu
 
 We evaluate how constrained multimodal schemas affect multi-turn dialogue and world-state consistency in 2D visual novel worlds across static and dynamic narration modes, analyzing both structured output reliability and decoding overhead. With Qwen3 - 8B and 14B
 
+**Keywords**: _Schematic Decoding, Constrained Decoding, Multimodality, Multimodal Performance, MLLMs, Text-Image Generation, Image-Text Generation, Image-Text Understanding_
+
 ---
 
 ## Experimental Setup
