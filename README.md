@@ -3,7 +3,7 @@
 
 ## Abstract
 
-How do we generate visual novels without going off-track and ensure its output is reliable and fast? We propose an evaluation on constrainted narrating's performance in Multimodal Large Language Models (MLLMs). Multimodal Large Language Models (MLLMs) enhance reasoning over tasks with different data modalities such as text, image, and video. In the case of visual novels, balancing the "world" during inference takes up a lot of resources, especially with how rich in storytelling and narration visual novels are. We evaluate how constrained multimodal schemas affect multi-turn dialogue and world-state consistency in 2D visual novel worlds across static and dynamic narration modes, analyzing both structured output reliability and decoding overhead. 
+How do we generate visual novels without going off-track and ensure its output is reliable and fast? We propose an evaluation on constrainted narrating's performance in Multimodal Large Language Models (MLLMs). Multimodal Large Language Models (MLLMs) enhance reasoning over tasks with different data modalities such as text, image, and video. In the case of visual novels, balancing the "world" during inference takes up a lot of resources, especially with how rich in storytelling and narration visual novels are. We evaluate how constrained multimodal schemas affect state consistency in MLLM-generated scenes for a visual novel across static and dynamic narration modes, analyzing both structured output reliability and decoding overhead. 
 
 **Keywords**: _Schematic Decoding, Constrained Decoding, Multimodality, Multimodal Performance, MLLMs, Text-Image Generation, Image-Text Generation, Image-Text Understanding_
 
