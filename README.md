@@ -1,5 +1,6 @@
 # Is Constrained Narrating Reliable for Multimodal Visual Novels? An Evaluation of Schematic Input Performance in MLLMs
 > Submission Plan: NAACL SRW 2027 (Student Research Workshop at NAACL 2027)
+> The study does not include constrained decoding at the kernel-level and only profiles with PyTorch profiler.
 
 ## Abstract
 
