@@ -1,0 +1,40 @@
+{
+  "type": "function",
+  "function": {
+      "name": f"generate_character_text_scene",
+      "description": "Generate the scene image displaying the character sprite with corresponding background and dialogue.",
+      "parameters": {
+          "type": "object",
+          "properties": {
+              "character_name": {
+                  "type": "object",
+                  "properties": {
+                      "character_sprite": {"type": "string"},
+                  },
+                  "required": [
+                      "character_sprite",
+                  ],
+              },
+              "background_image": {
+                  "type": "object",
+                  "properties": {
+                      "background_image": {"type": "string"},
+                  },
+                  "required": [
+                      "background_image",
+                  ],
+              },
+              "character_dialogue": {
+                  "type": "object",
+                  "properties": {
+                      "character_dialogue": {"type": "string"},
+                  },
+                  "required": [
+                      "cCharacter_dialogue",
+                  ],
+              },
+          },
+          "required": ["character_name", "background", "character_dialogue"],
+      },
+  },
+}
