@@ -1,7 +1,7 @@
 {
   "type": "function",
   "function": {
-      "name": f"generate_character_text_scene",
+      "name": "generate_character_text_scene",
       "description": "Generate the scene image displaying the character sprite with corresponding background and dialogue.",
       "parameters": {
           "type": "object",
