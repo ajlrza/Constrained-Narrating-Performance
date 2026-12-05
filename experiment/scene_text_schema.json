@@ -1,0 +1,40 @@
+{
+  "type": "function",
+  "function": {
+      "name": "generate_character_text_scene",
+      "description": "Generate the scene text description displaying the character sprite with corresponding background and dialogue.",
+      "parameters": {
+          "type": "object",
+          "properties": {
+              "characater_name": {
+                  "type": "object",
+                  "properties": {
+                      "character_sprite": {"type": "string"},
+                  },
+                  "required": [
+                      "character_sprite",
+                  ],
+              },
+              "background_image": {
+                  "type": "object",
+                  "properties": {
+                      "background_image": {"type": "string"},
+                  },
+                  "required": [
+                      "background_image",
+                  ],
+              },
+              "characater_dialogue": {
+                  "type": "object",
+                  "properties": {
+                      "character_dialogue": {"type": "string"},
+                  },
+                  "required": [
+                      "character_dialogue",
+                  ],
+              },
+          },
+          "required": ["character_name", "background_image", "charcater_dialogue"],
+      },
+  },
+}
