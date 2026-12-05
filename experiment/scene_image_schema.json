@@ -30,7 +30,7 @@
                       "character_dialogue": {"type": "string"},
                   },
                   "required": [
-                      "cCharacter_dialogue",
+                      "character_dialogue",
                   ],
               },
           },
