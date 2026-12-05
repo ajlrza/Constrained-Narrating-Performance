@@ -1,8 +1,8 @@
-world_building_schema = {
+world_build_schema = {
     "type": "function",
     "function": {
-        "name": "generate_world_building_schema",
-        "description": "Generate 5 character sprites, 3 backgrounds, and dialogues for 5 characters.",
+        "name": "generate_world_build_schema",
+        "description": "Generate the 5 character sprites, 3 backgrounds, and dialogues for 5 characters.",
         "parameters": {
             "type": "object",
             "properties": {
@@ -59,10 +59,10 @@ world_building_schema = {
     },
 }
 
-text_scene_schema = {
+scene_text_schema = {
     "type": "function",
     "function": {
-        "name": "generate_character_text_scene",
+        "name": "generate_text_scene",
         "description": "Generate the scene text description displaying the character sprite with corresponding background and dialogue.",
         "parameters": {
             "type": "object",
@@ -100,10 +100,10 @@ text_scene_schema = {
     },
 }
 
-image_scene_schema = {
+scene_image_schema = {
     "type": "function",
     "function": {
-        "name": f"generate_character_text_scene",
+        "name": "generate_image_scene",
         "description": "Generate the scene image displaying the character sprite with corresponding background and dialogue.",
         "parameters": {
             "type": "object",
